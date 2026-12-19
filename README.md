@@ -10,7 +10,7 @@
 
 | Project Name | Link | Language(s) |
 | :---: | :---: | :---: |
-| [![usragnt](https://img.shields.io/badge/usragnt-%23181825?style=for-the-badge&labelColor=%23CDD6F4)](https://github.com/marciea/usragnt) | [marciea/GitHub](https://github.com/marciea) | **Python** |
+| [![usragnt](https://img.shields.io/badge/usragnt-%23181825?style=for-the-badge&labelColor=%23CDD6F4)](https://github.com/marciea/usragnt) | [marciea/GitHub](https://github.com/marciea/usragnt) | **Python** |
 | [![rose](https://img.shields.io/badge/rose-11111b?style=for-the-badge&labelColor=181825)](https://github.com/marciea/rose) | [marciea/Github](https://github.com/marciea/rose) | **N/A (for now)** |
 
 </div>
